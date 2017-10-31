@@ -48,13 +48,18 @@ splashScreen ---> mainMenu (changeState)
 
 ## Menu_UI
 mainMenu ---> playGame (changeState)
+
          ---> powerSelection ---> mainMenu
+
          ---> quitGame
 
 ## Play_UI
 playGame ---> options ---> mainMenu (changeState)
+
                       ---> quitGame
+
                       ---> playGame ---> winGame (changeState)
+
                                     ---> loseGame (changeState)
 
 ## Win_UI
