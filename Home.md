@@ -54,8 +54,30 @@ _Press these and stuff should happen_
 
 # Gameplay Mechanics
 
+## Cards/Abilities/IDK
+Number of types of cards are 10.
 
-# Enemies
+### Offsensive
+ - Fireball (high single target damage, can hit player if no summons present).
+ - Frost Nova (Very low damage, freezes summons for 2 seconds).
+ - Lightning Strike (Moderate damage to player).
+
+### Defensive
+ - Heal (Heal player).
+ - Shield ()
+ - Resource boon (Increase resource regeneration by 50% for 10 seconds).
+
+### Summoning
+ - Velociraptor.
+ - Bird.
+ - 
+
+### WildCards
+ - Kill all (removes all summons from play).
+
+## Inventory/Abilities/IDK
+ - Maximum of 15 per Deck.
+ - Maximum number of duplicates are 3.
 
 
 # Multiplayer & Bonus Materials
