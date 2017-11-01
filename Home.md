@@ -54,6 +54,10 @@ _Press these and stuff should happen_
 
 # Gameplay Mechanics
 
+## Players
+
+### Health
+
 ## Cards/Abilities/IDK
 Number of types of cards are 10.
 
