@@ -57,24 +57,50 @@ _Press these and stuff should happen_
 ## Players
 
 ### Health
+Max health 100.
+Game over when health <= 0.
+
+### Resource
+The resources the wizards use are energy.
+ - regeneration (1 per 2 seconds).
 
 ## Cards/Abilities/IDK
 Number of types of cards are 10.
 
 ### Offsensive
- - Fireball (high single target damage, can hit player if no summons present).
- - Frost Nova (Very low damage, freezes summons for 2 seconds).
- - Lightning Strike (Moderate damage to player).
+#### Fireball (high single target damage, can hit player if no summons present).
+ - Cost (2).
+ - Speed (Fast).
+ - Damage (High).
+
+#### Frost Nova (Very low damage, freezes summons for 2 seconds).
+
+#### Lightning Strike (Moderate damage to player).
 
 ### Defensive
- - Heal (Heal player).
- - Shield ()
- - Resource boon (Increase resource regeneration by 50% for 10 seconds).
+#### Heal (Heal player).
+
+#### Shield
+ - Cost ().
+ - Health ().
+
+#### Resource boon (Increase resource regeneration by 50% for 10 seconds).
 
 ### Summoning
- - Velociraptor.
- - Bird.
- - 
+#### Velociraptor
+ - Cost (4).
+ - Health (Moderate).
+ - Movement (left or right).
+ - Speed (Fast).
+ - Damage (Low).
+ - Attack Rate (Low).
+
+#### Bird.
+ - Cost (3).
+ - Health (Low).
+ - Movement (flying).
+ - Speed (Fast).
+ - Damage (Low).
 
 ### WildCards
  - Kill all (removes all summons from play).
