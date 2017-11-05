@@ -78,6 +78,8 @@ Number of types of cards are 10.
 #### Lightning Strike (Moderate damage to player).
 
 ### Defensive
+#### Knockback
+
 #### Heal (Heal player).
 
 #### Shield
@@ -87,7 +89,7 @@ Number of types of cards are 10.
 #### Resource boon (Increase resource regeneration by 50% for 10 seconds).
 
 ### Summoning
-#### Velociraptor
+#### DragonWarrior
  - Cost (4).
  - Health (Moderate).
  - Movement (left or right).
