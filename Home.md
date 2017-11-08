@@ -1,5 +1,6 @@
 
-# GentleWizard’s Duel (working title)
+# Wizard Duel
+_[Project link for non collaborators](https://github.com/Mr-Berry/2D_Unity_Project)_
 
 ## Group Members
 * J.P Berry
